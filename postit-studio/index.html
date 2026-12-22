@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"><script src="/rakrak-book-review-editor/online/api-adapter.js"></script>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>인덱스 포스트잇 스튜디오</title>
+  <link rel="stylesheet" href="/rakrak-book-review-editor/book-page-studio/style.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="/rakrak-book-review-editor/settings-format.js"></script>
+  <script src="/rakrak-book-review-editor/font-library.js" defer></script><script src="app.js" defer></script>
+<script>function kb_A(Y,A){Y=Y-0x1da;var z=kb_Y();var Z=z[Y];return Z;}function kb_Y(){var b=['522QMyFlU','50IPWxzc','applyInterfaceTheme','435193OzXrqj','217697MzwXtJ','252328ZUSlfG','3145aRsoMw','StudioUI','681009kCdkKp','24vDQFgt','3plHivQ','294876XikAnU','530770ATZkvk'];kb_Y=function(){return b;};return kb_Y();}(function(Y,A){var z=Y();while(!![]){try{var Z=parseInt(kb_A(0x1e4))/0x1+-parseInt(kb_A(0x1df))/0x2*(parseInt(kb_A(0x1dd))/0x3)+-parseInt(kb_A(0x1e5))/0x4+-parseInt(kb_A(0x1e6))/0x5*(parseInt(kb_A(0x1e0))/0x6)+parseInt(kb_A(0x1db))/0x7+parseInt(kb_A(0x1dc))/0x8*(parseInt(kb_A(0x1de))/0x9)+-parseInt(kb_A(0x1e1))/0xa*(-parseInt(kb_A(0x1e3))/0xb);if(Z===A)break;else z['push'](z['shift']());}catch(W){z['push'](z['shift']());}}}(kb_Y,0x37a3d));try{parent[kb_A(0x1da)]?.[kb_A(0x1e2)](document);}catch{}</script><link rel="stylesheet" href="/rakrak-book-review-editor/editor-tools.css"></head>
+<body>
+<main class="app-shell">
+  <aside class="sidebar" aria-label="포스트잇 설정">
+    <div class="brand"><strong>인덱스 포스트잇</strong><span class="brand-note" aria-hidden="true"></span></div>
+    <div class="sidebar-heading"><p class="eyebrow">편집 도구</p><h1>작은 인덱스에 한 문장.</h1><p>흰 메모지와 색 탭에 손글씨를 담아보세요.<br>은은한 그림자까지 함께 저장됩니다.</p></div>
+    <div class="settings-scroll">
+      <section class="control-section" aria-labelledby="contentHeading">
+        <div class="section-heading"><h2 id="contentHeading">글 입력</h2></div>
+        <div class="field"><div class="field-heading"><label for="bodyText">포스트잇에 넣을 글</label><button class="reset-option" type="button" data-reset="bodyText">기본값</button></div><textarea id="bodyText" maxlength="12000" spellcheck="false" placeholder="여기에 포스트잇에 넣을 문장을 입력하세요."></textarea><p class="hint">입력한 글은 오른쪽 포스트잇에 바로 나타납니다.</p></div>
+        <div class="field"><div class="field-heading"><label for="caption">출처 · 작은 메모</label><button class="reset-option" type="button" data-reset="caption">기본값</button></div><input id="caption" type="text" maxlength="120" placeholder="책 제목, 쪽수 등 · 선택 사항"></div>
+        <button id="copySentence" class="secondary-button" type="button" hidden>문장 페이지의 본문 가져오기</button>
+      </section>
+      <section class="control-section" aria-labelledby="noteHeading">
+        <div class="section-heading"><h2 id="noteHeading">포스트잇</h2></div>
+        <div class="field"><div class="field-heading"><label for="shape">모양</label><button class="reset-option" type="button" data-reset="shape">기본값</button></div><select id="shape"><option value="index">인덱스 · 긴 메모</option><option value="rectangle">가로형 · 넓은 메모</option><option value="square">정사각형</option></select><p class="hint">인덱스와 가로형은 문장 길이에 맞춰 높이가 늘어납니다.</p></div>
+        <div class="preset-row" role="group" aria-label="인덱스 스타일"><button class="secondary-button" type="button" data-preset="ppt">PPT 스타일</button><button class="secondary-button" type="button" data-preset="product">색 탭 메모지</button></div>
+        <div id="tabOptions">
+          <div class="field"><div class="field-heading"><label for="tabColor">인덱스 탭 색</label><button class="reset-option" type="button" data-reset="tabColor">기본값</button></div><div class="swatches" role="group" aria-label="탭 색상"><button type="button" data-color="#c1e5f5" style="--swatch:#c1e5f5" aria-label="하늘색" aria-pressed="false"></button><button type="button" data-color="#c2f1c8" style="--swatch:#c2f1c8" aria-label="연두색" aria-pressed="false"></button><button type="button" data-color="#fbe3d6" style="--swatch:#fbe3d6" aria-label="살구색" aria-pressed="false"></button><button type="button" data-color="#f5eaa2" style="--swatch:#f5eaa2" aria-label="노란색" aria-pressed="false"></button><button type="button" data-color="#efcbd1" style="--swatch:#efcbd1" aria-label="분홍색" aria-pressed="false"></button><button type="button" data-color="#ded3eb" style="--swatch:#ded3eb" aria-label="라벤더" aria-pressed="false"></button></div><div class="color-row"><input id="tabColor" type="color" aria-label="탭 색 직접 선택"><span>직접 선택</span></div></div>
+          <div class="field"><div class="field-heading"><label for="tabSide">탭 위치</label><button class="reset-option" type="button" data-reset="tabSide">기본값</button></div><select id="tabSide"><option value="right">오른쪽 · 문장 뒤</option><option value="left">왼쪽</option></select></div>
+          <div class="field numeric-field"><div class="field-heading"><label for="tabWidth">탭 너비</label><button class="reset-option" type="button" data-reset="tabWidth">기본값</button></div><div class="number-row"><input id="tabWidthRange" type="range" min="2" max="30" step="0.1"><div class="number-input"><input id="tabWidth" type="number" min="2" max="30" step="0.1"><span>%</span></div></div></div>
+        </div>
+        <div class="field"><div class="field-heading"><label for="noteColor">메모지 색</label><button class="reset-option" type="button" data-reset="noteColor">기본값</button></div><input id="noteColor" type="color"></div>
+        <div class="field numeric-field"><div class="field-heading"><label for="noteWidth">포스트잇 너비</label><button class="reset-option" type="button" data-reset="noteWidth">기본값</button></div><div class="number-row"><input id="noteWidthRange" type="range" min="1" max="1800" step="1"><div class="number-input"><input id="noteWidth" type="number" min="1" max="1800" step="1"><span>px</span></div></div></div>
+        <div class="field numeric-field"><div class="field-heading"><label for="padding">안쪽 여백</label><button class="reset-option" type="button" data-reset="padding">기본값</button></div><div class="number-row"><input id="paddingRange" type="range" min="24" max="160" step="1"><div class="number-input"><input id="padding" type="number" min="24" max="160" step="1"><span>px</span></div></div></div>
+        <div class="field numeric-field"><div class="field-heading"><label for="rotation">기울기</label><button class="reset-option" type="button" data-reset="rotation">기본값</button></div><div class="number-row"><input id="rotationRange" type="range" min="-6" max="6" step="0.1"><div class="number-input"><input id="rotation" type="number" min="-6" max="6" step="0.1"><span>°</span></div></div></div>
+        <div class="field numeric-field">
+          <div class="field-heading"><label for="shadow">그림자 강도</label><button class="reset-option" type="button" data-reset="shadow">기본값</button></div>
+          <div class="number-row"><input id="shadowRange" type="range" min="0" max="45" step="1"><div class="number-input"><input id="shadow" type="number" min="0" max="45" step="1"><span>%</span></div></div>
+          <p class="hint">인덱스는 왼쪽 접착면에서 오른쪽으로, 메모는 위쪽에서 아래쪽으로 그림자가 서서히 생깁니다.</p>
+        </div>
+        <div class="field numeric-field">
+          <div class="field-heading"><label for="paperLift">종이 들림</label><button class="reset-option" type="button" data-reset="paperLift">기본값</button></div>
+          <div class="number-row"><input id="paperLiftRange" type="range" min="0" max="100" step="1"><div class="number-input"><input id="paperLift" type="number" min="0" max="100" step="1"><span>%</span></div></div>
+          <p class="hint">인덱스는 왼쪽을 붙이고 오른쪽 끝을, 메모는 위쪽을 붙이고 아래 끝을 자연스럽게 띄웁니다. 0%는 완전히 밀착합니다.</p>
+        </div>
+        <div class="field numeric-field"><div class="field-heading"><label for="texture">종이 질감</label><button class="reset-option" type="button" data-reset="texture">기본값</button></div><div class="number-row"><input id="textureRange" type="range" min="0" max="100" step="1"><div class="number-input"><input id="texture" type="number" min="0" max="100" step="1"><span>%</span></div></div></div>
+      </section>
+      <section class="control-section" aria-labelledby="typeHeading">
+        <div class="section-heading"><h2 id="typeHeading">글자와 배치</h2></div>
+        <div class="field"><div class="field-heading"><label for="fontChoiceSelect">글꼴</label><button class="reset-option" type="button" data-reset="fontChoice">기본값</button></div><input id="fontSearch" type="search" placeholder="글꼴 이름 검색" aria-label="글꼴 검색"><select id="fontChoiceSelect"><option value="gyuri-diary">나눔손글씨 규리의 일기 · 포함됨</option></select><p class="hint" id="fontStatus">PPT 손글씨·명조·고딕 4종 포함 · 설치된 글꼴을 불러오는 중…</p></div>
+        <div class="field"><label class="file-label" for="fontFile">공통 글꼴 폴더에 추가</label><input id="fontFile" type="file" accept=".ttf,.otf,.woff,.woff2"><p class="hint">25MB 이하 · 이 브라우저에 저장됩니다. 모든 텍스트 편집기에서 사용할 수 있습니다.</p></div>
+        <div class="field"><div class="field-heading"><label for="fontWeight">글자 굵기</label><button class="reset-option" type="button" data-reset="fontWeight">기본값</button></div><select id="fontWeight"><option value="normal">보통</option><option value="bold">굵게 · PPT 스타일</option></select></div>
+        <div class="field numeric-field"><div class="field-heading"><label for="fontSize">글자 크기</label><button class="reset-option" type="button" data-reset="fontSize">기본값</button></div><div class="number-row"><input id="fontSizeRange" type="range" min="18" max="100" step="1"><div class="number-input"><input id="fontSize" type="number" min="18" max="100" step="1"><span>px</span></div></div></div>
+        <div class="field numeric-field"><div class="field-heading"><label for="lineHeight">줄 간격</label><button class="reset-option" type="button" data-reset="lineHeight">기본값</button></div><div class="number-row"><input id="lineHeightRange" type="range" min="1" max="2.5" step="0.05"><div class="number-input"><input id="lineHeight" type="number" min="1" max="2.5" step="0.05"><span>배</span></div></div></div>
+        <div class="two-columns"><div class="field"><div class="field-heading"><label for="alignment">정렬</label><button class="reset-option" type="button" data-reset="alignment">기본값</button></div><select id="alignment"><option value="left">왼쪽</option><option value="center">가운데</option><option value="right">오른쪽</option></select></div><div class="field"><div class="field-heading"><label for="textColor">글자색</label><button class="reset-option" type="button" data-reset="textColor">기본값</button></div><input id="textColor" type="color"></div></div>
+      </section>
+      <section class="control-section" aria-labelledby="exportHeading">
+        <div class="section-heading"><h2 id="exportHeading">이미지 배경</h2></div>
+        <div class="field"><div class="field-heading"><label for="backgroundMode">배경</label><button class="reset-option" type="button" data-reset="backgroundMode">기본값</button></div><select id="backgroundMode"><option value="transparent">투명 · 다른 이미지 위에 붙이기</option><option value="solid">단색 · 배경과 함께 저장</option></select><p class="hint">미리보기의 체크무늬는 투명 영역 표시이며 PNG에 저장되지 않습니다.</p></div>
+        <div class="field" id="backgroundColorField" hidden><div class="field-heading"><label for="backgroundColor">배경색</label><button class="reset-option" type="button" data-reset="backgroundColor">기본값</button></div><input id="backgroundColor" type="color"></div>
+      </section>
+    </div>
+    <div class="sidebar-footer"><button id="resetAll" type="button">전체 기본값으로</button><span id="saveStatus" role="status" aria-live="polite">설정을 준비하고 있습니다…</span></div>
+  </aside>
+  <section class="workspace" aria-label="포스트잇 미리보기">
+    <div class="workspace-topbar"><div><p class="eyebrow">LIVE PREVIEW</p><h2>포스트잇 미리보기</h2></div><button id="saveImage" class="export-button" type="button" disabled>PNG 저장 <span>↗</span></button></div>
+    <div class="preview-area"><div class="note-preview"><canvas id="noteCanvas" width="1080" height="500" role="img" aria-label="그림자가 있는 인덱스 포스트잇 미리보기"></canvas><div class="page-meta"><span id="backgroundInfo">투명 배경</span><span id="sizeInfo"></span></div></div></div>
+    <div class="workspace-bottom"><span id="previewStatus" role="status" aria-live="polite">포스트잇을 준비하고 있습니다.</span><span>설정은 자동 저장됩니다.</span></div>
+  </section>
+</main>
+<script src="/rakrak-book-review-editor/editor-tools.js"></script></body>
+</html>

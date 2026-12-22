@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"><script src="/rakrak-book-review-editor/online/api-adapter.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>종이 페이지 스튜디오</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="/rakrak-book-review-editor/workspace/highlight-patterns.js" defer></script>
+  <script src="/rakrak-book-review-editor/workspace/productivity.js" defer></script>
+  <script src="/rakrak-book-review-editor/workspace/selection-toolbar.js" defer></script>
+  <script src="/rakrak-book-review-editor/font-library.js" defer></script><script src="app.js" defer></script>
+<script>function k9_A(Y,A){Y=Y-0x1da;var z=k9_Y();var Z=z[Y];return Z;}function k9_Y(){var b=['522QMyFlU','50IPWxzc','applyInterfaceTheme','435193OzXrqj','217697MzwXtJ','252328ZUSlfG','3145aRsoMw','StudioUI','681009kCdkKp','24vDQFgt','3plHivQ','294876XikAnU','530770ATZkvk'];k9_Y=function(){return b;};return k9_Y();}(function(Y,A){var z=Y();while(!![]){try{var Z=parseInt(k9_A(0x1e4))/0x1+-parseInt(k9_A(0x1df))/0x2*(parseInt(k9_A(0x1dd))/0x3)+-parseInt(k9_A(0x1e5))/0x4+-parseInt(k9_A(0x1e6))/0x5*(parseInt(k9_A(0x1e0))/0x6)+parseInt(k9_A(0x1db))/0x7+parseInt(k9_A(0x1dc))/0x8*(parseInt(k9_A(0x1de))/0x9)+-parseInt(k9_A(0x1e1))/0xa*(-parseInt(k9_A(0x1e3))/0xb);if(Z===A)break;else z['push'](z['shift']());}catch(W){z['push'](z['shift']());}}}(k9_Y,0x37a3d));try{parent[k9_A(0x1da)]?.[k9_A(0x1e2)](document);}catch{}</script><link rel="stylesheet" href="/rakrak-book-review-editor/editor-tools.css"></head>
+<body>
+<main class="app-shell">
+  <aside class="sidebar" aria-label="페이지 설정">
+    <div class="brand"><div><strong>종이 페이지</strong></div></div>
+    <div class="sidebar-heading">
+      <p class="eyebrow">편집 도구</p>
+      <h1>문장을 종이 한 장에.</h1>
+      <p>문장과 종이를 조정하면 오른쪽 페이지에 바로 반영됩니다.</p>
+    </div>
+    <div class="settings-scroll">
+      <section class="control-section" aria-labelledby="contentHeading">
+        <div class="section-heading"><span>01</span><h2 id="contentHeading">문장</h2></div>
+        <div class="field">
+          <div class="field-heading"><label for="bodyText">본문</label><button class="reset-option" type="button" data-reset="bodyText" aria-label="본문 기본값으로">기본값</button></div>
+          <textarea id="bodyText" spellcheck="false" placeholder="여기에 문장을 입력하세요."></textarea>
+        </div>
+        <p class="hint">글을 선택하면 작업 캔버스와 같은 서식 도구가 떠요. 미리보기의 글은 더블클릭해 직접 고칠 수 있습니다.</p>
+        <div id="paperStyleList" data-settings-label="부분 서식"></div>
+        <div class="field">
+          <div class="field-heading"><label for="highlightColor">형광펜 색</label><button class="reset-option" type="button" data-reset="highlightColor" aria-label="형광펜 색 기본값으로">기본값</button></div>
+          <div class="highlight-row">
+            <select id="highlightColor"><option value="#ffe56a">노랑</option><option value="#a5e88c">초록</option><option value="#8dd9ff">하늘</option><option value="#ffc0d5">분홍</option><option value="#d0b7ff">보라</option><option value="#ffc68e">주황</option></select>
+            <button id="applyHighlight" type="button" disabled>선택 칠하기</button>
+          </div>
+          <div class="highlight-pattern-controls"><label for="highlightPattern">하이라이트 무늬</label><select id="highlightPattern"><option value="solid">단색</option><option value="stripe">사선 스트라이프</option><option value="dots">작은 도트</option><option value="stars">엇갈린 별</option><option value="check">깅엄 체크</option><option value="clover">클로버 인덱스</option><option value="starline">별 인덱스</option><option value="wave">가는 물결</option><option value="watercolor">수채 번짐</option></select><canvas id="highlightPatternPreview" width="250" height="36" aria-label="선택한 하이라이트 무늬 미리보기"></canvas><label for="highlightPatternScale">무늬 크기</label><input id="highlightPatternScale" type="number" min="0.6" max="1.8" step="0.1"><input id="highlightPatternScaleRange" type="range" min="0.6" max="1.8" step="0.1" aria-label="하이라이트 무늬 크기"></div>
+          <div class="inline-actions"><button id="removeHighlight" type="button" disabled>선택 지우기</button><button class="reset-option" type="button" data-reset="highlights">칠한 곳 전체 지우기</button></div>
+          <p class="hint" id="selectionStatus">본문에서 문장을 드래그해 선택하세요.</p>
+        </div>
+        <div class="two-columns">
+          <div class="field"><div class="field-heading"><label for="bookTitle">책 제목</label><button class="reset-option" type="button" data-reset="bookTitle" aria-label="책 제목 기본값으로">기본값</button></div><input id="bookTitle" type="text" maxlength="70" placeholder="선택 사항"></div>
+          <div class="field"><div class="field-heading"><label for="pageNumber">쪽수</label><button class="reset-option" type="button" data-reset="pageNumber" aria-label="쪽수 기본값으로">기본값</button></div><input id="pageNumber" type="text" maxlength="12" placeholder="선택 사항"></div>
+        </div>
+        <div class="field"><div class="field-heading"><label for="pageNumberPosition">쪽수 기준 위치</label><button class="reset-option" type="button" data-reset="pageNumberPosition" aria-label="쪽수 기준 위치 기본값으로">기본값</button></div><select id="pageNumberPosition"><option value="bottom-center">아래 가운데 · 기존 위치</option><option value="bottom-left">아래 왼쪽</option><option value="bottom-right">아래 오른쪽</option></select></div>
+        <div class="field numeric-field" data-key="pageNumberOffsetX"><div class="field-heading"><label for="pageNumberOffsetX">쪽수 가로 이동</label><button class="reset-option" type="button" data-reset="pageNumberOffsetX" aria-label="쪽수 가로 이동 기본값으로">기본값</button></div><div class="number-row"><input id="pageNumberOffsetXRange" type="range" min="-500" max="500" step="5"><div class="number-input"><input id="pageNumberOffsetX" type="number" step="1"><span>px</span></div></div></div>
+        <div class="field numeric-field" data-key="pageNumberOffsetY"><div class="field-heading"><label for="pageNumberOffsetY">쪽수 세로 이동</label><button class="reset-option" type="button" data-reset="pageNumberOffsetY" aria-label="쪽수 세로 이동 기본값으로">기본값</button></div><div class="number-row"><input id="pageNumberOffsetYRange" type="range" min="-700" max="700" step="5"><div class="number-input"><input id="pageNumberOffsetY" type="number" step="1"><span>px</span></div></div></div>
+        <p class="hint position-hint">가로는 +가 오른쪽, 세로는 +가 아래쪽입니다. 숫자 칸에는 범위 밖 값도 입력할 수 있습니다.</p>
+      </section>
+
+      <section class="control-section" aria-labelledby="typeHeading">
+        <div class="section-heading"><span>02</span><h2 id="typeHeading">글자와 배치</h2></div>
+        <div class="field numeric-field" data-key="fontSize"><div class="field-heading"><label for="fontSize">글자 크기</label><button class="reset-option" type="button" data-reset="fontSize" aria-label="글자 크기 기본값으로">기본값</button></div><div class="number-row"><input id="fontSizeRange" type="range" min="12" max="100" step="1"><div class="number-input"><input id="fontSize" type="number" min="1" step="1"><span>px</span></div></div></div>
+        <div class="field"><div class="field-heading"><label for="textFit">본문 자동 맞춤</label><button class="reset-option" type="button" data-reset="textFit">기본값</button></div><select id="textFit"><option value="off">글자 크기 유지</option><option value="shrink">여백 안에 자동 축소</option></select></div>
+        <div class="field numeric-field" data-key="minFontSize"><div class="field-heading"><label for="minFontSize">최소 글자 크기</label><button class="reset-option" type="button" data-reset="minFontSize">기본값</button></div><div class="number-row"><input id="minFontSizeRange" type="range" min="12" max="60" step="1" aria-label="최소 글자 크기"><div class="number-input"><input id="minFontSize" type="number" min="1" max="600" step="1" aria-describedby="textFitInfo"><span>px</span></div></div><p class="hint">개별 크기가 있으면 가장 작은 글자를 기준으로 제한합니다.</p><p id="textFitInfo" class="hint" role="status" aria-live="polite"></p></div>
+        <div class="field numeric-field" data-key="lineHeight"><div class="field-heading"><label for="lineHeight">줄 간격</label><button class="reset-option" type="button" data-reset="lineHeight" aria-label="줄 간격 기본값으로">기본값</button></div><div class="number-row"><input id="lineHeightRange" type="range" min="0.8" max="3.5" step="0.05"><div class="number-input"><input id="lineHeight" type="number" min="0.1" step="0.05"><span>배</span></div></div></div>
+        <div class="two-columns">
+          <div class="field"><div class="field-heading"><label for="position">본문 위치</label><button class="reset-option" type="button" data-reset="position" aria-label="본문 위치 기본값으로">기본값</button></div><select id="position"><option value="top">위쪽</option><option value="middle">가운데</option></select></div>
+          <div class="field"><div class="field-heading"><label for="alignment">정렬</label><button class="reset-option" type="button" data-reset="alignment" aria-label="정렬 기본값으로">기본값</button></div><select id="alignment"><option value="left">왼쪽</option><option value="justify">양쪽</option><option value="center">가운데</option><option value="right">오른쪽</option></select></div>
+        </div>
+        <div class="field"><div class="field-heading"><label for="textBlockAlign">글 묶음 가로 배치</label><button class="reset-option" type="button" data-reset="textBlockAlign">기본값</button></div><select id="textBlockAlign"><option value="left">왼쪽 여백부터</option><option value="center">가운데</option></select><p class="hint">왼쪽 정렬을 유지하면서 글 전체를 좌우 여백 안의 가운데에 놓을 수 있습니다.</p></div>
+      </section>
+
+      <section class="control-section" aria-labelledby="marginHeading">
+        <div class="section-heading"><span>03</span><h2 id="marginHeading">여백</h2></div>
+        <p class="section-note">숫자 입력에는 제한이 없습니다. 글이 페이지 밖으로 나가도 그대로 저장됩니다.</p>
+        <div class="field numeric-field" data-key="marginLeft"><div class="field-heading"><label for="marginLeft">왼쪽</label><button class="reset-option" type="button" data-reset="marginLeft" aria-label="왼쪽 여백 기본값으로">기본값</button></div><div class="number-row"><input id="marginLeftRange" type="range" min="-300" max="650" step="5"><div class="number-input"><input id="marginLeft" type="number" step="1"><span>px</span></div></div></div>
+        <div class="field numeric-field" data-key="marginRight"><div class="field-heading"><label for="marginRight">오른쪽</label><button class="reset-option" type="button" data-reset="marginRight" aria-label="오른쪽 여백 기본값으로">기본값</button></div><div class="number-row"><input id="marginRightRange" type="range" min="-300" max="650" step="5"><div class="number-input"><input id="marginRight" type="number" step="1"><span>px</span></div></div></div>
+        <div class="field numeric-field" data-key="marginTop"><div class="field-heading"><label for="marginTop">위쪽</label><button class="reset-option" type="button" data-reset="marginTop" aria-label="위쪽 여백 기본값으로">기본값</button></div><div class="number-row"><input id="marginTopRange" type="range" min="-300" max="750" step="5"><div class="number-input"><input id="marginTop" type="number" step="1"><span>px</span></div></div></div>
+        <div class="field numeric-field" data-key="marginBottom"><div class="field-heading"><label for="marginBottom">아래쪽</label><button class="reset-option" type="button" data-reset="marginBottom" aria-label="아래쪽 여백 기본값으로">기본값</button></div><div class="number-row"><input id="marginBottomRange" type="range" min="-300" max="750" step="5"><div class="number-input"><input id="marginBottom" type="number" step="1"><span>px</span></div></div></div>
+      </section>
+
+      <section class="control-section" aria-labelledby="paperHeading">
+        <div class="section-heading"><span>04</span><h2 id="paperHeading">종이와 빛</h2></div>
+        <div class="field"><div class="field-heading"><label for="paperSizeMode">종이 크기</label><button class="reset-option" type="button" data-reset="paperSizeMode">기본값</button></div><select id="paperSizeMode"><option value="auto">본문에 맞춤 · 높이 자동</option><option value="fixed">기존 4:5 · 1080 × 1350</option><option value="manual">직접 지정</option></select><p class="hint">실제 줄 수·글자 크기·줄 간격과 위아래 여백을 합해 높이를 맞춥니다. 책 제목과 쪽수 자리도 포함됩니다.</p></div>
+        <div class="field numeric-field" id="paperWidthField" data-key="paperWidth"><div class="field-heading"><label for="paperWidth">종이 너비</label><button class="reset-option" type="button" data-reset="paperWidth">기본값</button></div><div class="number-row"><input id="paperWidthRange" type="range" min="128" max="2160" step="1"><div class="number-input"><input id="paperWidth" type="number" min="128" max="2160" step="1"><span>px</span></div></div></div>
+        <div class="field numeric-field" id="paperHeightField" data-key="paperHeight" hidden><div class="field-heading"><label for="paperHeight">종이 높이</label><button class="reset-option" type="button" data-reset="paperHeight">기본값</button></div><div class="number-row"><input id="paperHeightRange" type="range" min="64" max="8192" step="1"><div class="number-input"><input id="paperHeight" type="number" min="64" max="8192" step="1"><span>px</span></div></div></div>
+        <p class="section-note" id="paperSizeInfo" role="status"></p>
+        <div class="field"><div class="field-heading"><label for="paperStyle">종이 스타일</label><button class="reset-option" type="button" data-reset="paperStyle" aria-label="종이 스타일 기본값으로">기본값</button></div><select id="paperStyle"><option value="white">백색 · 고운 종이</option><option value="ivory">아이보리 · 책 종이</option><option value="yellow">노란 종이 · 오래된 책</option><option value="rough">미색 · 거친 종이</option><option value="daylight">자연광 · 밝은 창가</option><option value="warmDaylight">자연광 · 따뜻한 오후</option></select></div>
+        <div class="field numeric-field" data-key="textureStrength"><div class="field-heading"><label for="textureStrength">종이 질감</label><button class="reset-option" type="button" data-reset="textureStrength" aria-label="종이 질감 기본값으로">기본값</button></div><div class="number-row"><input id="textureStrengthRange" type="range" min="0" max="100" step="1"><div class="number-input"><input id="textureStrength" type="number" min="0" max="100" step="1"><span>%</span></div></div></div>
+        <div class="field numeric-field" id="lightingField" data-key="lightStrength" hidden><div class="field-heading"><label for="lightStrength">자연광 강도</label><button class="reset-option" type="button" data-reset="lightStrength" aria-label="자연광 강도 기본값으로">기본값</button></div><div class="number-row"><input id="lightStrengthRange" type="range" min="0" max="100" step="1"><div class="number-input"><input id="lightStrength" type="number" min="0" max="100" step="1"><span>%</span></div></div></div>
+      </section>
+
+      <section class="control-section" aria-labelledby="fontHeading">
+        <div class="section-heading"><span>05</span><h2 id="fontHeading">글꼴</h2></div>
+        <div class="field">
+          <div class="field-heading"><label for="fontChoiceSelect">글꼴</label><button class="reset-option" type="button" data-reset="fontChoice" aria-label="글꼴 기본값으로">기본값</button></div>
+          <input id="fontSearch" type="search" placeholder="글꼴 이름 검색" aria-label="글꼴 검색">
+          <select id="fontChoiceSelect"><option value="default">기본 · 마루 부리 Regular (포함됨)</option></select>
+          <p class="hint" id="fontStatus">명조·고딕 4종 포함 · 설치된 글꼴을 불러오는 중…</p>
+        </div>
+        <div class="field"><label class="file-label" for="fontFile">공통 글꼴 폴더에 추가</label><input id="fontFile" type="file" accept=".ttf,.otf,.woff,.woff2"><p class="hint">`fonts` 폴더에 저장되어 모든 텍스트 편집기에서 사용할 수 있습니다. 폴더에 파일을 직접 넣어도 됩니다.</p></div>
+      </section>
+    </div>
+    <div class="sidebar-footer"><button id="resetAll" type="button">전체 기본값으로</button><span id="saveStatus" role="status" aria-live="polite">설정을 불러오는 중…</span></div>
+  </aside>
+
+  <section class="workspace" aria-label="페이지 미리보기">
+    <div class="workspace-topbar"><div><p class="eyebrow">LIVE PREVIEW</p><h2>페이지 미리보기</h2></div><div class="preview-actions"><div class="zoom-controls" aria-label="미리보기 확대 축소"><button id="zoomOut" type="button" aria-label="미리보기 축소">−</button><input id="previewZoomRange" type="range" min="25" max="400" step="5" aria-label="미리보기 배율 슬라이더"><div class="zoom-value"><input id="previewZoom" type="number" min="25" max="400" step="1" aria-label="미리보기 배율"><span>%</span></div><button id="zoomIn" type="button" aria-label="미리보기 확대">+</button><button class="zoom-reset" type="button" data-reset="previewZoom">기본</button></div><button id="saveImage" class="export-button" type="button">PNG 저장 <span>↗</span></button></div></div>
+    <div class="preview-area"><div class="preview-stage"><div class="page-wrap"><div class="page-edge"><canvas id="pageCanvas" width="1080" height="1350" role="img" aria-label="종이 질감 위에 문장을 배치한 미리보기"></canvas></div><div class="page-meta"><span>4:5 종이</span><span>1080 × 1350 px</span></div></div></div></div>
+    <div class="workspace-bottom"><span id="pageStatus" role="status" aria-live="polite">페이지를 준비하고 있습니다.</span><span>설정은 settings.ini에 자동 저장됩니다.</span></div>
+  </section>
+</main>
+<script src="/rakrak-book-review-editor/editor-tools.js"></script></body>
+</html>
