@@ -21,9 +21,9 @@ html[data-ui-theme] #annotationTools .ink-palette button.inspector-color-recent-
 .inspector-color-popover[hidden]{display:none!important}
 .inspector-color-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 10px}
 .inspector-color-title{font-size:13px;font-weight:750;line-height:1.35;letter-spacing:-.01em}
-.inspector-color-close{display:grid;place-items:center;flex:none;width:28px;height:28px;margin:0;padding:0;border:1px solid transparent;border-radius:8px;background:transparent;color:var(--ui-muted,#5e6c63);font:18px/1 system-ui,sans-serif;cursor:pointer}
-.inspector-color-close:hover{background:var(--ui-soft,#f3f7f2);color:var(--ui-text,#24362b)}
-.inspector-color-close:focus-visible{outline:2px solid var(--ui-focus,#286954);outline-offset:2px}
+#inspectorColorPopover .inspector-color-close{display:grid;place-items:center;flex:none;width:28px;height:28px;min-height:28px;margin:0;padding:0;border:1px solid transparent;border-radius:8px;background:transparent;color:var(--ui-muted,#5e6c63);font:18px/1 system-ui,sans-serif;cursor:pointer;box-shadow:none}
+#inspectorColorPopover .inspector-color-close:hover{background:var(--ui-soft,#f3f7f2);color:var(--ui-text,#24362b)}
+#inspectorColorPopover .inspector-color-close:focus-visible{outline:2px solid var(--ui-focus,#286954);outline-offset:2px}
 .inspector-color-current{display:flex;align-items:center;gap:10px;margin:0 0 12px}
 .inspector-color-current-chip{flex:none;width:40px;height:40px;border:1px solid #00000024;border-radius:10px;box-shadow:inset 0 0 0 1px #ffffff80}
 .inspector-color-current-text{display:grid;gap:2px;min-width:0}
@@ -45,16 +45,17 @@ html[data-ui-theme] #annotationTools .ink-palette button.inspector-color-recent-
 .inspector-color-recent-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:12px 0 6px;font-size:11px}
 .inspector-color-count{font:600 10.5px/1 ui-monospace,SFMono-Regular,Consolas,monospace;color:var(--ui-muted,#5e6c63);white-space:nowrap}
 .inspector-color-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px;margin:0 0 10px}
-.inspector-color-swatch{display:flex;align-items:center;justify-content:center;box-sizing:border-box;width:100%;min-width:0;height:auto;aspect-ratio:1;margin:0;padding:0;border:1px solid #00000024;border-radius:8px;background:#fff;color:var(--ui-muted,#5e6c63);font:650 13px/1 system-ui,sans-serif;cursor:pointer;box-shadow:inset 0 0 0 1px #ffffff80}
-.inspector-color-swatch:hover{border-color:var(--ui-strong,#859a8e)}
-.inspector-color-swatch.is-empty{background:repeating-linear-gradient(45deg,var(--ui-soft,#f5f8fd) 0 5px,var(--ui-active,#e8efff) 5px 10px)!important;border:1px dashed var(--ui-strong,#859a8e)!important;box-shadow:none}
-.inspector-color-swatch.is-empty:hover{background:var(--ui-active,#e8efff)!important}
-.inspector-color-swatch:focus-visible{outline:2px solid var(--ui-focus,#286954);outline-offset:2px}
-.inspector-color-swatch[aria-pressed="true"]{outline:2px solid var(--ui-accent,#2751bb);outline-offset:2px}
-.inspector-color-add-toggle{display:flex;align-items:center;justify-content:center;box-sizing:border-box;width:100%!important;min-height:40px;margin:0;padding:8px 10px;border:1px solid var(--ui-border,#c4cfc6);border-radius:9px;background:var(--ui-soft,#f5f8fd);color:var(--ui-text,#24362b);font:650 12px/1.2 system-ui,sans-serif;cursor:pointer}
-.inspector-color-add-toggle:hover{border-color:var(--ui-strong,#859a8e);background:var(--ui-active,#e8efff)}
-.inspector-color-add-toggle:focus-visible{outline:2px solid var(--ui-focus,#286954);outline-offset:2px}
-.inspector-color-add-toggle[hidden]{display:none!important}
+#inspectorColorPopover .inspector-color-swatch{display:flex;align-items:center;justify-content:center;box-sizing:border-box;width:100%;min-width:0;height:auto;min-height:0;aspect-ratio:1;margin:0;padding:0;border:1px solid #00000024;border-radius:8px;background:#fff;color:var(--ui-muted,#5e6c63);font:650 13px/1 system-ui,sans-serif;cursor:pointer;box-shadow:inset 0 0 0 1px #ffffff80}
+#inspectorColorPopover .inspector-color-swatch[hidden]{display:none!important}
+#inspectorColorPopover .inspector-color-swatch:hover{border-color:var(--ui-strong,#859a8e)}
+#inspectorColorPopover .inspector-color-swatch.is-empty{background:repeating-linear-gradient(45deg,var(--ui-soft,#f5f8fd) 0 5px,var(--ui-active,#e8efff) 5px 10px)!important;border:1px dashed var(--ui-strong,#859a8e)!important;box-shadow:none}
+#inspectorColorPopover .inspector-color-swatch.is-empty:hover{background:var(--ui-active,#e8efff)!important}
+#inspectorColorPopover .inspector-color-swatch:focus-visible{outline:2px solid var(--ui-focus,#286954);outline-offset:2px}
+#inspectorColorPopover .inspector-color-swatch[aria-pressed="true"]{outline:2px solid var(--ui-accent,#2751bb);outline-offset:2px}
+#inspectorColorPopover .inspector-color-add-toggle{display:flex;align-items:center;justify-content:center;box-sizing:border-box;width:100%!important;min-height:40px;margin:0;padding:8px 10px;border:1px solid var(--ui-border,#c4cfc6);border-radius:9px;background:var(--ui-soft,#f5f8fd);color:var(--ui-text,#24362b);font:650 12px/1.2 system-ui,sans-serif;cursor:pointer}
+#inspectorColorPopover .inspector-color-add-toggle:hover{border-color:var(--ui-strong,#859a8e);background:var(--ui-active,#e8efff)}
+#inspectorColorPopover .inspector-color-add-toggle:focus-visible{outline:2px solid var(--ui-focus,#286954);outline-offset:2px}
+#inspectorColorPopover .inspector-color-add-toggle[hidden]{display:none!important}
 .inspector-color-add{display:grid;gap:8px;margin:8px 0 0;padding:10px;border:1px solid var(--sx-border-subtle,#e1e8f2);border-radius:10px;background:var(--ui-soft,#f5f8fd)}
 .inspector-color-add[hidden]{display:none!important}
 .inspector-color-add>strong{font-size:11.5px;line-height:1.3}
@@ -104,6 +105,7 @@ html[data-ui-theme] #annotationTools .ink-palette button.inspector-color-recent-
  html[data-ui-theme] .workspace-shell #inspector{container-type:inline-size;container-name:inspector}
  @container inspector (max-width:390px){
   html[data-ui-theme] .workspace-shell #inspector label.property:has(.inspector-color-row){grid-column:1 / -1}
+  html[data-ui-theme] .workspace-shell #inspector .settings-task-nav button .ui-icon{display:none}
  }
  @container inspector (min-width:410px){
   html[data-ui-theme] .workspace-shell #inspector :is(.geometry-details,.inspector-detail) > .settings-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 10px;align-items:start}
@@ -112,7 +114,7 @@ html[data-ui-theme] #annotationTools .ink-palette button.inspector-color-recent-
   html[data-ui-theme] .workspace-shell #inspector :is(.geometry-details,.inspector-detail) > .settings-fields > label.property[data-settings-label="요소 이름"],
   html[data-ui-theme] .workspace-shell #inspector :is(.geometry-details,.inspector-detail) > .settings-fields > label.property[data-settings-label="출처"]{grid-column:1 / -1}
   html[data-ui-theme] .workspace-shell #inspector .text-primary{grid-template-columns:repeat(2,minmax(0,1fr))}
-  html[data-ui-theme] .workspace-shell #inspector .alignment-tools > div{grid-template-columns:repeat(3,minmax(0,1fr))}
+  html[data-ui-theme] .workspace-shell #inspector .alignment-tools > .settings-fields > div{grid-template-columns:repeat(3,minmax(0,1fr))}
   html[data-ui-theme] .workspace-shell #inspector .settings-task-panel[data-settings-task="layout"],
   html[data-ui-theme] .workspace-shell #inspector .settings-task-panel[data-settings-task="surface"],
   html[data-ui-theme] .workspace-shell #inspector .settings-task-panel[data-settings-task="effects"]{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 10px;align-items:start}
@@ -124,7 +126,7 @@ html[data-ui-theme] #annotationTools .ink-palette button.inspector-color-recent-
   html[data-ui-theme] .workspace-shell #inspector .settings-task-panel[data-settings-task="layout"],
   html[data-ui-theme] .workspace-shell #inspector .settings-task-panel[data-settings-task="surface"],
   html[data-ui-theme] .workspace-shell #inspector .settings-task-panel[data-settings-task="effects"]{grid-template-columns:repeat(3,minmax(0,1fr))}
-  html[data-ui-theme] .workspace-shell #inspector .alignment-tools > div{grid-template-columns:repeat(6,minmax(0,1fr))}
+  html[data-ui-theme] .workspace-shell #inspector .alignment-tools > .settings-fields > div{grid-template-columns:repeat(4,minmax(0,1fr))}
   html[data-ui-theme] .workspace-shell #inspector .inspector-color-trigger-label{display:none}
  }
 }

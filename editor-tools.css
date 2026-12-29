@@ -951,26 +951,37 @@ html[data-ui-theme] .template-intro,html[data-ui-theme] .template-empty,html[dat
 html[data-ui-theme] .template-tabs button{background:var(--ui-soft);color:var(--ui-text);border-color:var(--sx-border-subtle)}
 html[data-ui-theme] .template-tabs button[aria-pressed=true]{background:var(--ui-accent);color:var(--ui-on-accent);border-color:var(--ui-accent)}
 .ui-icon{width:14px;height:14px;flex:none;display:inline-block;vertical-align:middle}
-header nav button,header .suite-menu > summary,header .settings-tools button,
-.ribbon-group-controls button,.ribbon-group-controls .workspace-menu > summary,
-.workspace-menu-body button,.command-group > summary,
-.inline-mark-actions button,#inspector .inspector-actions button,
-#inspector .group-actions button,#inspector .text-actions button,
-#inspector .geometry-details > .settings-fields > button,
-#inspector .alignment-tools button,#inspector .settings-task-nav button{
+header nav button:not([hidden]),header .suite-menu > summary,header .settings-tools button:not([hidden]),
+.ribbon-group-controls > button:not([hidden]),.ribbon-group-controls .workspace-menu > summary,
+.workspace-menu-body button:not([hidden]),.command-group > summary,
+.inline-mark-actions button:not([hidden]),#inspector .inspector-actions button:not([hidden]),
+#inspector .group-actions button:not([hidden]),#inspector .text-actions button:not([hidden]),
+#inspector .geometry-details > .settings-fields > button:not([hidden]),#inspector #zoomSelection:not([hidden]),
+#inspector .alignment-tools button:not([hidden]),.settings-task-nav button:not([hidden]){
  display:inline-flex;align-items:center;gap:5px;
 }
+.workspace-history button,.zoom-tools button,.cover-design-actions button,
+#inspector .group-actions button,#inspector .geometry-details > .settings-fields > button,
+#inspector #zoomSelection,.settings-task-nav button{justify-content:center}
 #inspector .alignment-tools button{justify-content:center;flex-direction:column;gap:3px;padding:7px 4px;font-size:10px}
 #inspector .alignment-tools button .ui-icon{width:15px;height:15px}
-#inspector .settings-task-nav button .ui-icon{width:13px;height:13px;opacity:.85}
-#inspector .settings-task-nav button[aria-selected="true"] .ui-icon{opacity:1}
+.settings-task-nav button .ui-icon{width:13px;height:13px;opacity:.85}
+.settings-task-nav button[aria-selected="true"] .ui-icon{opacity:1}
 .canvas-top .quick-insert-bar .quick-symbol .ui-icon{width:14px;height:14px}
 .context-menu-lead{display:inline-flex;align-items:center;gap:7px;min-width:0}
 .context-menu-lead .ui-icon{width:14px;height:14px;opacity:.85}
-.workspace-menu-body button{justify-content:flex-start}
-.edit-menu-tools button{display:flex;flex-direction:row;flex-wrap:wrap;align-items:center;gap:5px}
-.edit-menu-tools button[data-shortcut]::after{flex:0 0 100%;padding-left:19px}
-.command-group > summary{display:flex;align-items:center;gap:6px}
+.workspace-menu-body button:not(.zoom-tools button){justify-content:flex-start}
+.workspace-menu-body .zoom-tools button,.workspace-menu-body .cover-design-actions button{justify-content:center}
+.edit-menu-tools button:not([hidden]){display:grid;grid-template-columns:14px minmax(0,1fr);align-items:start;column-gap:6px;row-gap:2px;text-align:left}
+.edit-menu-tools button .ui-icon{margin-top:2px}
+.edit-menu-tools button[data-shortcut]::after{grid-column:2;padding-left:0}
+.command-group > summary{display:flex;align-items:center;gap:6px;list-style:none}
+.command-group > summary::-webkit-details-marker{display:none}
+.command-group > summary::after{content:'›';margin-left:auto;font-size:16px;line-height:1;color:var(--ui-muted);transition:transform .15s ease}
+.command-group[open] > summary::after{transform:rotate(90deg)}
+html[data-ui-theme=contrast] .canvas-quick-bar,
+html[data-ui-theme=contrast] #inspectorColorPopover,
+html[data-ui-theme=contrast] .inspector-color-cover-section{border:2px solid var(--ui-strong)!important}
 html[data-ui-theme] .template-save{background:var(--ui-accent);color:var(--ui-on-accent);border-color:var(--ui-accent)}
 html[data-ui-theme] .template-select{color:var(--ui-text)}
 html[data-ui-theme] .template-actions{border-top-color:var(--sx-border-subtle)}
