@@ -11,6 +11,8 @@ body>header .laklak-account-btn:is([data-state=permission],[data-state=conflict]
 .laklak-drive-dialog{display:grid;gap:14px;font-size:13px;line-height:1.6;min-width:min(460px,78vw)}
 .laklak-drive-section{display:grid;gap:9px;padding:12px 14px;border:1px solid #e1e6e9;border-radius:11px;background:#fbfcfc}
 .laklak-drive-section h3{margin:0;font-size:13px;font-weight:700;color:#1f2e36;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.laklak-logout-btn{border:1px solid #e2b9b9;background:#fff6f6;color:#9b2c2c;font-size:11.5px;font-weight:600;padding:4px 10px;border-radius:7px;cursor:pointer}
+.laklak-logout-btn:hover{background:#fdeaea;border-color:#d49898}
 .laklak-drive-section p{margin:0;color:#4a5860;font-size:12.5px}
 .laklak-google-btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;width:100%;padding:10px 14px;border:1px solid #cfd7dc;border-radius:9px;background:#fff;color:#1f2e36;font-weight:600;font-size:13px;cursor:pointer;box-shadow:0 1px 3px rgba(0,0,0,.06)}
 .laklak-google-btn:hover{background:#f7f9fa;border-color:#a8b6be}
