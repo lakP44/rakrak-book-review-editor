@@ -312,6 +312,24 @@ html[data-ui-theme] .canvas-context-menu hr{border-color:var(--ui-border)}
  .caption-heading{display:flex;align-items:center;justify-content:space-between;gap:20px}.caption-heading h2{margin:0;font-size:23px}.caption-heading p{margin:6px 0 0;color:var(--ui-muted,#778477);font-size:13px}#captionCount{font-size:13px;color:var(--ui-muted,#778477);white-space:nowrap}
  .caption-intro{font-size:13px;line-height:1.7;margin:0;color:var(--ui-muted,#778477)}.caption-toolbar{display:flex;align-items:center;flex-wrap:wrap;gap:8px}.caption-toolbar button{border:1px solid var(--ui-border,#dce2d7);background:var(--ui-soft,#f5f7f4);color:var(--ui-text,#35443b)}.caption-toolbar label{font-size:13px;display:flex;align-items:center;gap:6px}.caption-toolbar .caption-font-size{margin-left:auto}.caption-font-size input{width:64px;padding:6px 8px;border:1px solid var(--ui-border,#dce2d7);border-radius:6px;background:var(--ui-surface,#fff);color:var(--ui-text,#35443b);font:inherit}.caption-toolbar .caption-published{margin-left:8px}
  .caption-label{font-size:13px;font-weight:600}#captionText{flex:1;min-height:440px;width:100%;resize:vertical;padding:22px 24px;border:1px solid var(--ui-border,#dce2d7);border-radius:8px;background:var(--ui-surface,#fff);color:var(--ui-text,#35443b);font:16px/1.95 system-ui,'Malgun Gothic',sans-serif;white-space:pre-wrap}#captionText:focus{outline:2px solid var(--ui-accent,#315e49);outline-offset:2px}.caption-save-status{margin:0;font-size:12px;color:var(--ui-muted,#778477)}
+.caption-per-slide{font-weight:600;color:var(--ui-text,#25343c);cursor:pointer}
+#captionText[hidden],.caption-label[hidden],.slide-caption-list[hidden]{display:none!important}
+.slide-caption-list{position:relative;flex:1;min-height:320px;display:flex;flex-direction:column;gap:12px;overflow-y:auto;padding:2px 4px 40vh 2px;scroll-behavior:smooth}
+.slide-caption-card{display:flex;flex-direction:column;gap:8px;padding:12px 14px;border:1.5px solid var(--ui-border,#dce2d7);border-radius:10px;background:var(--ui-surface,#fff);transition:border-color .15s,box-shadow .15s,background .15s}
+.slide-caption-card.active{border-color:var(--ui-accent,#315e49);box-shadow:0 0 0 2px color-mix(in srgb,var(--ui-accent,#315e49) 18%,transparent);background:var(--ui-surface,#fff)}
+.slide-caption-card.over-limit{border-color:var(--ui-warning,#b45309)}
+.slide-caption-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.slide-caption-title{border:0;background:transparent;padding:2px 6px 2px 0;font:inherit;font-size:13px;font-weight:700;color:var(--ui-text,#25343c);cursor:pointer;text-align:left;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.slide-caption-card.active .slide-caption-title{color:var(--ui-accent,#25598a)}
+.slide-caption-count{font-size:11px;color:var(--ui-muted,#708071);white-space:nowrap;font-variant-numeric:tabular-nums}
+.slide-caption-count.over{color:var(--ui-warning,#b45309);font-weight:700}
+.slide-caption-copy{border:1px solid var(--ui-border,#dce2d7);background:var(--ui-soft,#f5f7f4);color:var(--ui-text,#35443b);border-radius:6px;padding:3px 8px;font-size:11px;cursor:pointer;white-space:nowrap}
+.slide-caption-copy:hover{background:var(--ui-active,#e7eee8)}
+.slide-caption-input{width:100%;min-height:128px;resize:vertical;padding:10px 12px;border:1px solid var(--ui-border,#dce2d7);border-radius:8px;background:var(--ui-surface,#fff);color:var(--ui-text,#25343c);font:16px/1.75 system-ui,'Malgun Gothic',sans-serif;white-space:pre-wrap}
+.slide-caption-input:focus{outline:2px solid var(--ui-accent,#315e49);outline-offset:1px}
+#panes.studio-paired #slideCaptionList{padding-bottom:35vh}
+#panes.studio-paired .slide-caption-card{padding:9px 10px;gap:6px}
+#panes.studio-paired .slide-caption-input{min-height:110px;padding:8px 10px}
  #captionCount.caption-over-limit{color:var(--ui-warning,#83511f);font-weight:600}.caption-limit-warning{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;color:var(--ui-warning,#83511f);font-size:13px}.caption-limit-warning[hidden]{display:none}.caption-limit-warning button{flex-shrink:0;padding:5px 9px;border:1px solid var(--ui-border,#dce2d7);background:var(--ui-soft,#f5f7f4);color:var(--ui-text,#35443b);font:inherit}
  #captionText{position:relative;z-index:1;background:transparent}.caption-highlight{display:block;position:absolute;z-index:0;overflow:hidden;pointer-events:none;user-select:none;color:transparent}.caption-highlight[hidden]{display:none}.caption-highlight-text{box-sizing:border-box;white-space:pre-wrap;overflow-wrap:break-word;color:transparent;transform-origin:top left}.caption-highlight mark{padding:0;margin:0;border:0;font:inherit;color:transparent;background:rgba(222,65,65,.17)}
 }
@@ -638,6 +656,7 @@ body[data-editor-type=cover] .stage[data-preview-preparing=true]::before{content
  #panes #captionPane .caption-tools .caption-toolbar label{flex-wrap:wrap}
  .caption-tools #captionSaveStatus{display:block;margin-top:14px;font-size:11px;line-height:1.6}
  .studio-compact-shell #panes #captionText{grid-column:2;grid-row:1;width:100%;height:100%;min-height:0;resize:none;margin:0;padding:12px}
+ .studio-compact-shell #panes #slideCaptionList{grid-column:2;grid-row:1/3;min-height:0;height:100%;overflow-y:auto;padding-right:4px}
  .studio-compact-shell #panes #captionLimitWarning{grid-column:2;grid-row:2;min-width:0}
 }
 @media(min-width:721px) and (max-width:1100px){
