@@ -1,25 +1,25 @@
 
 #canvasGrid{position:absolute;inset:0;display:none;pointer-events:none;background-image:linear-gradient(to right,rgba(42,97,82,.17) 1px,transparent 1px),linear-gradient(to bottom,rgba(42,97,82,.17) 1px,transparent 1px),linear-gradient(to right,rgba(42,97,82,.075) 1px,transparent 1px),linear-gradient(to bottom,rgba(42,97,82,.075) 1px,transparent 1px);background-size:calc(var(--grid-step,60px)*5) calc(var(--grid-step,60px)*5),calc(var(--grid-step,60px)*5) calc(var(--grid-step,60px)*5),var(--grid-step,60px) var(--grid-step,60px),var(--grid-step,60px) var(--grid-step,60px)}
 #canvasFrame.show-grid #canvasGrid{display:block}
-.canvas-grid-options{display:grid;gap:5px;margin-top:4px;padding:9px 10px 7px;border-top:1px solid #e3e9dd}
-.canvas-grid-options strong{font-size:11px;color:#4d6453}
+.canvas-grid-options{display:grid;gap:5px;margin-top:4px;padding:9px 10px 7px;border-top:1px solid var(--ui-border,#e3e9dd)}
+.canvas-grid-options strong{font-size:11px;color:var(--ui-text,#4d6453)}
 .canvas-grid-options label.grid-toggle{display:flex;align-items:center;gap:7px;font-size:11px;padding:3px 0;cursor:pointer}
 .canvas-grid-options label.grid-toggle input{margin:0}
 .canvas-grid-options .grid-size-field{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:11px;padding:3px 0}
 .canvas-grid-options select{max-width:115px}
-.canvas-grid-options small{font-size:10px;line-height:1.55;color:#788973}
+.canvas-grid-options small{font-size:10px;line-height:1.55;color:var(--ui-muted,#788973)}
 .shape-picker{display:grid;gap:12px;width:min(630px,100%)}
-.shape-picker>p{margin:0;font-size:12px;line-height:1.65;color:#65756a}
+.shape-picker>p{margin:0;font-size:12px;line-height:1.65;color:var(--ui-muted,#65756a)}
 .shape-picker-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:8px}
-.shape-picker-item{display:flex;flex-direction:column;align-items:center;gap:5px;padding:9px 7px 8px;background:#f7f6ef;border:1px solid #d7dfd2;border-radius:10px;min-height:130px;font-size:11px;color:#42574a;transition:transform .12s ease,border-color .12s ease,background .12s ease}
-.shape-picker-item:hover,.shape-picker-item:focus-visible{background:#fffdf4;border-color:#6f927a;transform:translateY(-1px)}
+.shape-picker-item{display:flex;flex-direction:column;align-items:center;gap:5px;padding:9px 7px 8px;background:var(--ui-soft,#f7f6ef);border:1px solid var(--ui-border,#d7dfd2);border-radius:10px;min-height:130px;font-size:11px;color:var(--ui-text,#42574a);transition:transform .12s ease,border-color .12s ease,background .12s ease}
+.shape-picker-item:hover,.shape-picker-item:focus-visible{background:var(--ui-active,#fffdf4);border-color:var(--ui-accent,#6f927a);transform:translateY(-1px)}
 .shape-picker-item canvas{width:100%;height:86px;object-fit:contain;display:block}
 .shape-palette{display:flex;flex-wrap:wrap;gap:6px;padding:2px 0 8px}
-.shape-palette-color{width:28px!important;height:28px!important;min-width:28px;padding:0!important;border-radius:50%!important;border:1px solid #bdc9ba!important;box-shadow:inset 0 0 0 2px #ffffff8c}
+.shape-palette-color{width:28px!important;height:28px!important;min-width:28px;padding:0!important;border-radius:50%!important;border:1px solid var(--ui-border,#bdc9ba)!important;box-shadow:inset 0 0 0 2px #ffffff8c}
 .shape-palette-color:hover{transform:scale(1.1)}
 .shape-flip-actions{display:flex;gap:6px;padding:4px 0}
-.text-plate-detail>small{display:block;font-size:10px;line-height:1.65;color:#77877b;margin:2px 0 7px}
+.text-plate-detail>small{display:block;font-size:10px;line-height:1.65;color:var(--ui-muted,#77877b);margin:2px 0 7px}
 .text-plate-presets{display:flex;flex-wrap:wrap;gap:5px;padding:3px 0 8px}
 .text-plate-presets button{font-size:10px;padding:5px 8px}
-.text-plate-presets button[aria-pressed="true"]{background:#425d4b;color:#fff;border-color:#425d4b}
+.text-plate-presets button[aria-pressed="true"]{background:var(--ui-accent,#425d4b);color:var(--ui-on-accent,#fff);border-color:var(--ui-accent,#425d4b)}
 @media(max-width:720px){.shape-picker-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.shape-picker-item{min-height:112px}.shape-picker-item canvas{height:68px}}

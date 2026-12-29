@@ -109,15 +109,17 @@
   color: var(--ui-muted, #647166);
   margin-right: 2px;
 }
+html[data-ui-theme] .sticker-picker .sticker-swatch,
 .sticker-swatch {
   width: 22px;
   height: 22px;
   padding: 0;
   border-radius: 50%;
-  border: 1.5px solid #8a948a;
+  border: 1.5px solid var(--ui-strong, #8a948a);
   cursor: pointer;
   flex: 0 0 auto;
 }
+html[data-ui-theme] .sticker-picker .sticker-swatch.is-auto,
 .sticker-swatch.is-auto {
   width: auto;
   border-radius: 11px;
@@ -259,6 +261,8 @@
   text-overflow: ellipsis;
   white-space: nowrap;
 }
+html[data-ui-theme] .sticker-picker .sticker-fav-btn,
+html[data-ui-theme] .sticker-picker .sticker-del-btn,
 .sticker-fav-btn,
 .sticker-del-btn {
   position: absolute;
@@ -282,13 +286,16 @@
 .sticker-fav-btn[aria-pressed="true"] {
   opacity: 1;
 }
+html[data-ui-theme] .sticker-picker .sticker-fav-btn[aria-pressed="true"],
 .sticker-fav-btn[aria-pressed="true"] {
   color: #f4cc5b;
   background: rgba(20, 24, 28, .72);
 }
+html[data-ui-theme] .sticker-picker .sticker-del-btn,
 .sticker-del-btn {
   right: 28px;
   background: rgba(164, 48, 48, .82);
+  color: #ffffff;
 }
 .sticker-status-row {
   display: flex;
@@ -322,16 +329,18 @@
   gap: 6px;
   margin: 4px 0 8px;
 }
+html[data-ui-theme] #inspector .sticker-inspector-swatch,
 .sticker-inspector-swatch {
   width: 24px;
   height: 24px;
   padding: 0;
   border-radius: 50%;
-  border: 1.5px solid #8a948a;
+  border: 1.5px solid var(--ui-strong, #8a948a);
   cursor: pointer;
 }
+html[data-ui-theme] #inspector .sticker-inspector-swatch[aria-pressed="true"],
 .sticker-inspector-swatch[aria-pressed="true"] {
-  outline: 2px solid #48775d;
+  outline: 2px solid var(--ui-focus, #48775d);
   outline-offset: 1px;
 }
 .sticker-inspector-actions {
