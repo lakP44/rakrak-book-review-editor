@@ -1,33 +1,34 @@
 
-body>header .laklak-file-status{flex-shrink:0;max-width:220px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;border:1px solid var(--ui-border);background:var(--ui-soft);color:var(--ui-text);font-size:12px;padding:6px 9px;min-height:30px}
+body>header .laklak-file-status{flex-shrink:0;max-width:220px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;border:1px solid var(--ui-border,#c5d1d8);background:var(--ui-soft,#f5f7f4);color:var(--ui-text,#1f2e36);font-size:12px;padding:6px 9px;min-height:30px}
 body>header .laklak-file-status[hidden]{display:none}
-body>header .laklak-file-status:is([data-state=permission],[data-state=conflict],[data-state=error]){border-color:#b7791f;background:#fff4d6;color:#5f3d00;font-weight:600}
-body>header .laklak-file-status[data-state=saved]{border-color:#7ba88b;background:#eff8f2;color:#214d31}
-body>header .laklak-account-btn{display:inline-flex;align-items:center;gap:6px;flex-shrink:0;white-space:nowrap;border:1px solid #c5d1d8;background:#fff;color:#1f2e36;font-size:12px;font-weight:600;padding:6px 11px;min-height:32px;border-radius:999px;box-shadow:0 1px 2px rgba(24,43,53,.06);transition:border-color .15s,background .15s}
-body>header .laklak-account-btn:hover{border-color:#8fa6b3;background:#f7fafb}
+body>header .laklak-file-status:is([data-state=permission],[data-state=conflict],[data-state=error]){border-color:var(--ui-warning,#b7791f);background:color-mix(in srgb,var(--ui-warning,#b7791f) 16%,var(--ui-surface,#fff));color:var(--ui-text,#5f3d00);font-weight:600}
+body>header .laklak-file-status[data-state=saved]{border-color:color-mix(in srgb,#3c9a63 55%,var(--ui-border,#7ba88b));background:color-mix(in srgb,#3c9a63 14%,var(--ui-surface,#fff));color:var(--ui-text,#214d31)}
+body>header .laklak-account-btn{display:inline-flex;align-items:center;gap:6px;flex-shrink:0;white-space:nowrap;border:1px solid var(--ui-border,#c5d1d8);background:var(--ui-surface,#fff);color:var(--ui-text,#1f2e36);font-size:12px;font-weight:600;padding:6px 11px;min-height:32px;border-radius:999px;box-shadow:0 1px 2px rgba(0,0,0,.08);transition:border-color .15s,background .15s}
+body>header .laklak-account-btn:hover{border-color:var(--ui-strong,#8fa6b3);background:var(--ui-soft,#f7fafb)}
 body>header .laklak-account-btn svg{width:14px;height:14px;flex-shrink:0}
-body>header .laklak-account-btn[data-state=saved],body>header .laklak-account-btn[data-state=saving]{border-color:#5a9a74;background:#eef8f2;color:#1e4d32}
-body>header .laklak-account-btn:is([data-state=permission],[data-state=conflict],[data-state=error]){border-color:#c48420;background:#fff4d6;color:#5f3d00}
-.laklak-drive-dialog{display:grid;gap:14px;font-size:13px;line-height:1.6;min-width:min(460px,78vw)}
-.laklak-drive-section{display:grid;gap:9px;padding:12px 14px;border:1px solid #e1e6e9;border-radius:11px;background:#fbfcfc}
-.laklak-drive-section h3{margin:0;font-size:13px;font-weight:700;color:#1f2e36;display:flex;align-items:center;justify-content:space-between;gap:8px}
-.laklak-logout-btn{border:1px solid #e2b9b9;background:#fff6f6;color:#9b2c2c;font-size:11.5px;font-weight:600;padding:4px 10px;border-radius:7px;cursor:pointer}
-.laklak-logout-btn:hover{background:#fdeaea;border-color:#d49898}
-.laklak-drive-section p{margin:0;color:#4a5860;font-size:12.5px}
-.laklak-google-btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;width:100%;padding:10px 14px;border:1px solid #cfd7dc;border-radius:9px;background:#fff;color:#1f2e36;font-weight:600;font-size:13px;cursor:pointer;box-shadow:0 1px 3px rgba(0,0,0,.06)}
-.laklak-google-btn:hover{background:#f7f9fa;border-color:#a8b6be}
+body>header .laklak-account-btn[data-state=saved],body>header .laklak-account-btn[data-state=saving]{border-color:color-mix(in srgb,#3c9a63 60%,var(--ui-border,#5a9a74));background:color-mix(in srgb,#3c9a63 16%,var(--ui-surface,#fff));color:var(--ui-text,#1e4d32)}
+body>header .laklak-account-btn:is([data-state=permission],[data-state=conflict],[data-state=error]){border-color:var(--ui-warning,#c48420);background:color-mix(in srgb,var(--ui-warning,#c48420) 18%,var(--ui-surface,#fff));color:var(--ui-text,#5f3d00)}
+.laklak-drive-dialog{display:grid;gap:14px;font-size:13px;line-height:1.6;min-width:min(460px,78vw);color:var(--ui-text,#1f2e36)}
+.laklak-drive-section{display:grid;gap:9px;padding:12px 14px;border:1px solid var(--ui-border,#e1e6e9);border-radius:11px;background:var(--ui-soft,#fbfcfc);color:var(--ui-text,#1f2e36)}
+.laklak-drive-section h3{margin:0;font-size:13px;font-weight:700;color:var(--ui-text,#1f2e36);display:flex;align-items:center;justify-content:space-between;gap:8px}
+.laklak-logout-btn{border:1px solid color-mix(in srgb,var(--ui-danger,#b33b47) 50%,var(--ui-border,#e2b9b9));background:color-mix(in srgb,var(--ui-danger,#b33b47) 14%,var(--ui-surface,#fff));color:var(--ui-danger,#9b2c2c);font-size:11.5px;font-weight:600;padding:4px 10px;border-radius:7px;cursor:pointer}
+.laklak-logout-btn:hover{background:color-mix(in srgb,var(--ui-danger,#b33b47) 24%,var(--ui-surface,#fff));border-color:var(--ui-danger,#d49898)}
+.laklak-drive-section p{margin:0;color:var(--ui-muted,#4a5860);font-size:12.5px}
+.laklak-google-btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;width:100%;padding:10px 14px;border:1px solid var(--ui-border,#cfd7dc);border-radius:9px;background:var(--ui-surface,#fff);color:var(--ui-text,#1f2e36);font-weight:600;font-size:13px;cursor:pointer;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.laklak-google-btn:hover{background:var(--ui-active,#f7f9fa);border-color:var(--ui-strong,#a8b6be)}
+.laklak-google-btn:disabled{opacity:.6;cursor:wait}
 .laklak-google-btn svg{width:17px;height:17px;flex-shrink:0}
-.laklak-drive-dialog label{display:grid;gap:4px;font-size:12px;color:#4a5860}
-.laklak-drive-dialog input[type=text],.laklak-drive-dialog input[type=url]{width:100%;padding:8px 10px;border:1px solid #cfd7dc;border-radius:7px;font:inherit;font-size:12px}
+.laklak-drive-dialog label{display:grid;gap:4px;font-size:12px;color:var(--ui-muted,#4a5860)}
+.laklak-drive-dialog input[type=text],.laklak-drive-dialog input[type=url],.laklak-drive-dialog select{width:100%;padding:8px 10px;border:1px solid var(--ui-border,#cfd7dc);border-radius:7px;background:var(--ui-surface,#fff);color:var(--ui-text,#1f2e36);font:inherit;font-size:12px}
 .laklak-drive-dialog .laklak-drive-row{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
-.laklak-drive-dialog .laklak-drive-row button{border:1px solid #cfd7dc;background:#fff;color:#25343c;font-size:12px;padding:6px 10px;border-radius:7px}
-.laklak-drive-dialog .laklak-drive-row button:hover{background:#f2f5f7}
-.laklak-drive-dialog .laklak-drive-check{display:flex;align-items:center;gap:7px;font-size:12.5px;color:#25343c}
+.laklak-drive-dialog .laklak-drive-row button{border:1px solid var(--ui-border,#cfd7dc);background:var(--ui-surface,#fff);color:var(--ui-text,#25343c);font-size:12px;padding:6px 10px;border-radius:7px}
+.laklak-drive-dialog .laklak-drive-row button:hover{background:var(--ui-active,#f2f5f7);border-color:var(--ui-strong,#a8b6be)}
+.laklak-drive-dialog .laklak-drive-check{display:flex;align-items:center;gap:7px;font-size:12.5px;color:var(--ui-text,#25343c);cursor:pointer}
 .laklak-drive-list{display:grid;gap:6px;max-height:200px;overflow:auto}
-.laklak-drive-item{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 10px;border:1px solid #dce1e4;border-radius:8px;background:#fff}
-.laklak-drive-item small{color:#6d7a82;display:block}
-.laklak-drive-config{border:1px solid #e1e6e9;border-radius:9px;padding:9px 12px;background:#f8fafb}
-.laklak-drive-config summary{cursor:pointer;font-size:12px;font-weight:600;color:#4a5860}
+.laklak-drive-item{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 10px;border:1px solid var(--ui-border,#dce1e4);border-radius:8px;background:var(--ui-surface,#fff);color:var(--ui-text,#25343c)}
+.laklak-drive-item small{color:var(--ui-muted,#6d7a82);display:block}
+.laklak-drive-config{border:1px solid var(--ui-border,#e1e6e9);border-radius:9px;padding:9px 12px;background:var(--ui-soft,#f8fafb);color:var(--ui-text,#25343c)}
+.laklak-drive-config summary{cursor:pointer;font-size:12px;font-weight:600;color:var(--ui-muted,#4a5860)}
 .laklak-drive-config-body{display:grid;gap:8px;margin-top:9px}
-.laklak-drive-privacy{font-size:11.5px;color:#627078}
-.laklak-drive-privacy a{color:#265b7a}
+.laklak-drive-privacy{font-size:11.5px;color:var(--ui-muted,#627078)}
+.laklak-drive-privacy a{color:var(--ui-accent,#265b7a)}
