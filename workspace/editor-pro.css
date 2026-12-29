@@ -1,8 +1,18 @@
 
 #canvasGrid{position:absolute;inset:0;display:none;pointer-events:none;background-image:linear-gradient(to right,rgba(42,97,82,.17) 1px,transparent 1px),linear-gradient(to bottom,rgba(42,97,82,.17) 1px,transparent 1px),linear-gradient(to right,rgba(42,97,82,.075) 1px,transparent 1px),linear-gradient(to bottom,rgba(42,97,82,.075) 1px,transparent 1px);background-size:calc(var(--grid-step,60px)*5) calc(var(--grid-step,60px)*5),calc(var(--grid-step,60px)*5) calc(var(--grid-step,60px)*5),var(--grid-step,60px) var(--grid-step,60px),var(--grid-step,60px) var(--grid-step,60px)}
 #canvasFrame.show-grid #canvasGrid{display:block}
+.canvas-safe-guide{position:absolute;inset:0;pointer-events:none;z-index:4;overflow:hidden}
+.canvas-safe-guide[hidden]{display:none!important}
+.safe-guide-box{position:absolute;box-sizing:border-box;pointer-events:none}
+.safe-guide-box.is-margin{border:1px dashed rgba(46,125,98,.55)}
+.safe-guide-box.is-profile{border:1.5px dashed rgba(37,99,235,.72)}
+.safe-guide-box.is-square{border:1.5px dashed rgba(217,119,6,.75)}
+.safe-guide-tag{position:absolute;top:3px;left:4px;padding:1px 5px;border-radius:4px;font:600 9.5px/1.35 system-ui,sans-serif;letter-spacing:.01em;white-space:nowrap;color:#fff;opacity:.88}
+.safe-guide-box.is-margin .safe-guide-tag{background:rgba(46,125,98,.82);top:auto;bottom:3px;left:auto;right:4px}
+.safe-guide-box.is-profile .safe-guide-tag{background:rgba(37,99,235,.85)}
+.safe-guide-box.is-square .safe-guide-tag{background:rgba(217,119,6,.88);left:auto;right:4px}
 .canvas-grid-options{display:grid;gap:5px;margin-top:4px;padding:9px 10px 7px;border-top:1px solid var(--ui-border,#e3e9dd)}
-.canvas-grid-options strong{font-size:11px;color:var(--ui-text,#4d6453)}
+.canvas-grid-options strong{display:inline-flex;align-items:center;gap:5px;font-size:11px;color:var(--ui-text,#4d6453)}
 .canvas-grid-options label.grid-toggle{display:flex;align-items:center;gap:7px;font-size:11px;padding:3px 0;cursor:pointer}
 .canvas-grid-options label.grid-toggle input{margin:0}
 .canvas-grid-options .grid-size-field{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:11px;padding:3px 0}

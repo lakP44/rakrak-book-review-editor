@@ -950,6 +950,27 @@ html[data-ui-theme] .template-panel{background:var(--ui-surface);color:var(--ui-
 html[data-ui-theme] .template-intro,html[data-ui-theme] .template-empty,html[data-ui-theme] .template-select small,html[data-ui-theme] .template-message{color:var(--ui-muted)}
 html[data-ui-theme] .template-tabs button{background:var(--ui-soft);color:var(--ui-text);border-color:var(--sx-border-subtle)}
 html[data-ui-theme] .template-tabs button[aria-pressed=true]{background:var(--ui-accent);color:var(--ui-on-accent);border-color:var(--ui-accent)}
+.ui-icon{width:14px;height:14px;flex:none;display:inline-block;vertical-align:middle}
+header nav button,header .suite-menu > summary,header .settings-tools button,
+.ribbon-group-controls button,.ribbon-group-controls .workspace-menu > summary,
+.workspace-menu-body button,.command-group > summary,
+.inline-mark-actions button,#inspector .inspector-actions button,
+#inspector .group-actions button,#inspector .text-actions button,
+#inspector .geometry-details > .settings-fields > button,
+#inspector .alignment-tools button,#inspector .settings-task-nav button{
+ display:inline-flex;align-items:center;gap:5px;
+}
+#inspector .alignment-tools button{justify-content:center;flex-direction:column;gap:3px;padding:7px 4px;font-size:10px}
+#inspector .alignment-tools button .ui-icon{width:15px;height:15px}
+#inspector .settings-task-nav button .ui-icon{width:13px;height:13px;opacity:.85}
+#inspector .settings-task-nav button[aria-selected="true"] .ui-icon{opacity:1}
+.canvas-top .quick-insert-bar .quick-symbol .ui-icon{width:14px;height:14px}
+.context-menu-lead{display:inline-flex;align-items:center;gap:7px;min-width:0}
+.context-menu-lead .ui-icon{width:14px;height:14px;opacity:.85}
+.workspace-menu-body button{justify-content:flex-start}
+.edit-menu-tools button{display:flex;flex-direction:row;flex-wrap:wrap;align-items:center;gap:5px}
+.edit-menu-tools button[data-shortcut]::after{flex:0 0 100%;padding-left:19px}
+.command-group > summary{display:flex;align-items:center;gap:6px}
 html[data-ui-theme] .template-save{background:var(--ui-accent);color:var(--ui-on-accent);border-color:var(--ui-accent)}
 html[data-ui-theme] .template-select{color:var(--ui-text)}
 html[data-ui-theme] .template-actions{border-top-color:var(--sx-border-subtle)}

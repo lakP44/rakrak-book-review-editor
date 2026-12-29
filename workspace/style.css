@@ -283,6 +283,14 @@ body.image-drop-ready #quickAddPhoto,body.image-drop-ready #emptyAddPhoto{outlin
 .geometry-details .aspect-lock-toggle input{width:15px;height:15px;accent-color:#527b60}
 #dragReadout{position:fixed;left:50%;bottom:45px;transform:translateX(-50%);z-index:140;padding:5px 12px;border-radius:999px;border:1px solid #ffffff26;background:#203b2ff2;color:#fff;font-size:11px;font-variant-numeric:tabular-nums;box-shadow:0 4px 16px #0d1e1659;pointer-events:none;white-space:nowrap}
 #dragReadout[hidden]{display:none}
+.canvas-quick-bar{position:fixed;z-index:45;display:inline-flex;align-items:center;gap:2px;padding:4px 5px;border-radius:10px;border:1px solid var(--ui-border,#c8d2c6);background:var(--ui-surface,#fff);color:var(--ui-text,#22332a);box-shadow:0 8px 24px rgba(15,25,35,.18);backdrop-filter:blur(8px)}
+.canvas-quick-bar[hidden]{display:none!important}
+.canvas-quick-bar button{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;padding:0;border:0;border-radius:7px;background:transparent;color:var(--ui-text,#22332a);cursor:pointer}
+.canvas-quick-bar button:hover:not(:disabled){background:var(--ui-active,#e7eee8);color:var(--ui-accent,#25598a)}
+.canvas-quick-bar button:disabled{opacity:.35;cursor:default}
+.canvas-quick-bar button.is-danger:hover:not(:disabled){background:color-mix(in srgb,var(--ui-danger,#c0392b) 15%,transparent);color:var(--ui-danger,#c0392b)}
+.canvas-quick-bar .ui-icon{width:15px;height:15px}
+.canvas-quick-bar .quick-bar-sep{width:1px;height:16px;margin:0 2px;background:var(--ui-border,#d5ddd4)}
 .text-primary .font-search{grid-column:1/-1;min-width:0;padding:6px 8px;border:1px solid var(--ui-border,#cbd8c7);border-radius:7px;background:var(--ui-surface,#fff);color:var(--ui-text,#26382e);font-size:11px}
 .font-picker-popover{position:fixed;z-index:160;display:flex;flex-direction:column;border:1px solid var(--ui-border,#cbd8c7);border-radius:10px;background:var(--ui-surface,#fff);color:var(--ui-text,#26382e);box-shadow:0 10px 28px rgba(15,28,22,.18);overflow:hidden}
 .font-picker-head{display:flex;align-items:center;gap:4px;padding:6px 8px;border-bottom:1px solid var(--ui-border,#e2e7df);background:var(--ui-soft,#f7f9f6)}
