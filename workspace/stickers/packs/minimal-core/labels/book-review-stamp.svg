@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" width="280" height="280">
+  
+  <circle cx="140" cy="140" r="124" fill="none" stroke="currentColor" stroke-width="5"/>
+  <circle cx="140" cy="140" r="110" fill="none" stroke="currentColor" stroke-width="2.2" stroke-dasharray="6 6"/>
+  <line x1="56" y1="104" x2="224" y2="104" stroke="currentColor" stroke-width="2.5"/>
+  <line x1="56" y1="176" x2="224" y2="176" stroke="currentColor" stroke-width="2.5"/>
+  <g transform="translate(99.00,63.00) scale(1.3750)"><path d="M 1.5 16 L 1.5 0.5 L 6.2 0.5 C 8.8 0.5 9.2 4.5 6.4 7.4 L 1.5 7.4 M 6.4 7.4 C 9.5 7.7 9.6 16 6.2 16 L 1.5 16" fill="none" stroke="currentColor" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(121.75,63.00) scale(1.3750)"><path d="M 5 0.5 C 8.3 0.5 9.2 4 9.2 8.2 C 9.2 12.5 8.3 16 5 16 C 1.7 16 0.8 12.5 0.8 8.2 C 0.8 4 1.7 0.5 5 0.5 Z" fill="none" stroke="currentColor" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(144.50,63.00) scale(1.3750)"><path d="M 5 0.5 C 8.3 0.5 9.2 4 9.2 8.2 C 9.2 12.5 8.3 16 5 16 C 1.7 16 0.8 12.5 0.8 8.2 C 0.8 4 1.7 0.5 5 0.5 Z" fill="none" stroke="currentColor" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(167.25,63.00) scale(1.3750)"><path d="M 1.6 0.5 L 1.6 16 M 8.6 0.5 L 2 8.4 L 8.8 16" fill="none" stroke="currentColor" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(77.50,128.00) scale(1.5000)"><path d="M 1.6 16 L 1.6 0.5 L 6.0 0.5 C 8.8 0.5 9.0 3.8 8.6 6.2 C 8.2 8.2 6.8 8.8 5.4 8.8 L 1.6 8.8 M 5.4 8.8 L 8.9 16" fill="none" stroke="currentColor" stroke-width="2.27" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(99.50,128.00) scale(1.5000)"><path d="M 8.4 0.5 L 1.6 0.5 L 1.6 16 L 8.6 16 M 1.6 8 L 7.2 8" fill="none" stroke="currentColor" stroke-width="2.27" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(121.50,128.00) scale(1.5000)"><path d="M 1.0 0.5 L 5 16 L 9.0 0.5" fill="none" stroke="currentColor" stroke-width="2.27" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(143.50,128.00) scale(1.5000)"><path d="M 5 0.5 L 5 16 M 2.6 0.5 L 7.4 0.5 M 2.6 16 L 7.4 16" fill="none" stroke="currentColor" stroke-width="2.27" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(165.50,128.00) scale(1.5000)"><path d="M 8.4 0.5 L 1.6 0.5 L 1.6 16 L 8.6 16 M 1.6 8 L 7.2 8" fill="none" stroke="currentColor" stroke-width="2.27" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(187.50,128.00) scale(1.5000)"><path d="M 0.6 0.5 L 2.8 16 L 5.0 5.5 L 7.2 16 L 9.4 0.5" fill="none" stroke="currentColor" stroke-width="2.27" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(111.19,196.50) scale(1.1875)"><path d="M 1.6 0.5 L 1.6 16 L 8.4 16" fill="none" stroke="currentColor" stroke-width="2.36" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(134.06,196.50) scale(1.1875)"><path d="M 5 0.5 C 8.3 0.5 9.2 4 9.2 8.2 C 9.2 12.5 8.3 16 5 16 C 1.7 16 0.8 12.5 0.8 8.2 C 0.8 4 1.7 0.5 5 0.5 Z" fill="none" stroke="currentColor" stroke-width="2.36" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(156.94,196.50) scale(1.1875)"><path d="M 8.8 3.2 C 7.6 1 5.8 0.4 4.2 0.6 C 1.4 1.1 0.8 4.4 0.8 8.2 C 0.8 12.2 1.6 15.6 4.6 15.9 C 7 16 8.8 14.3 8.8 11.4 L 8.8 8.8 L 5.2 8.8" fill="none" stroke="currentColor" stroke-width="2.36" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>

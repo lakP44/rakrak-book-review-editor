@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 220" width="240" height="220">
+  
+  <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="8.5">
+    <g transform="rotate(-24 94 94)">
+      <path d="M 94 28 C 78 66 64 88 64 108 C 64 125 77 138 94 138 C 111 138 124 125 124 108 C 124 88 110 66 94 28 Z"/>
+    </g>
+    <g transform="rotate(18 164 108)">
+      <path d="M 164 62 C 153 89 143 105 143 119 C 143 131 152 140 164 140 C 176 140 185 131 185 119 C 185 105 175 89 164 62 Z"/>
+    </g>
+    <g transform="rotate(-10 128 176)">
+      <path d="M 128 148 C 121 165 115 174 115 182 C 115 190 121 196 128 196 C 135 196 141 190 141 182 C 141 174 135 165 128 148 Z"/>
+    </g>
+  </g>
+</svg>

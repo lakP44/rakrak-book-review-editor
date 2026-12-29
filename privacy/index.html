@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>개인정보처리방침 · 락락 북리뷰 에디터</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f5f4f0;color:#243038;font-family:system-ui,-apple-system,"Malgun Gothic",sans-serif;line-height:1.75}
+main{max-width:740px;margin:40px auto;padding:32px 28px;background:#fff;border:1px solid #dfe4e7;border-radius:14px}
+h1{margin:0 0 8px;font-size:24px;letter-spacing:-.4px}
+.sub{margin:0 0 26px;font-size:13px;color:#687680}
+h2{margin:26px 0 10px;font-size:17px;border-bottom:1px solid #ebeff1;padding-bottom:6px}
+p,li{font-size:14px;color:#334048}
+ul{padding-left:20px}
+a{color:#265b7a}
+</style>
+</head>
+<body>
+<main>
+<h1>개인정보처리방침</h1>
+<p class="sub">락락 북리뷰 에디터 (https://lakp44.github.io/rakrak-book-review-editor/)</p>
+
+<h2>1. 기본 원칙 (로컬 우선 저장)</h2>
+<p>락락 북리뷰 에디터는 로그인 없이도 모든 편집 기능을 사용할 수 있습니다. 사용자가 입력한 글, 사진, 설정, 프리셋은 기본적으로 사용자의 브라우저(IndexedDB · localStorage)에만 저장되며 외부로 전송되지 않습니다.</p>
+
+<h2>2. Google 계정 및 Google Drive 연동 시 수집·이용 항목</h2>
+<p>사용자가 선택적으로 「구글 드라이브」 자동 동기화 기능을 연결한 경우에 한해 아래 정보만 처리합니다.</p>
+<ul>
+<li><strong>Google 이메일 주소</strong>: 현재 연결된 계정을 화면에 표시하는 용도로만 사용합니다.</li>
+<li><strong>Google Drive 권한 (<code>drive.file</code>)</strong>: 이 앱이 사용자 본인의 구글 드라이브에 생성한 전용 폴더(<code>락락 북리뷰 에디터</code>) 내의 설정 파일과 작업 파일(<code>.bookstagram.json</code>)만 읽고 씁니다. 사용자의 다른 드라이브 파일에는 일절 접근하지 않습니다.</li>
+<li><strong>토큰 갱신 정보</strong>: 1시간마다 만료되는 접근 토큰을 자동으로 연장하기 위해, Google OAuth 갱신 토큰(<code>refresh_token</code>)만 AES-256-GCM으로 암호화하여 Supabase 토큰 갱신 브로커에 임시 보관합니다. 작업 파일과 사진 원본은 운영자의 DB에 저장하지 않으며 오직 사용자 본인의 구글 드라이브에만 보관됩니다.</li>
+</ul>
+
+<h2>3. 보관 기간 및 파기</h2>
+<ul>
+<li>에디터의 「구글 드라이브 → 연결 해제」를 누르면 보관 중인 암호화 갱신 토큰을 즉시 삭제하고 Google 권한을 철회합니다.</li>
+<li>구글 계정 보안 설정(<a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">myaccount.google.com/permissions</a>)에서도 언제든 앱 연결을 해제할 수 있습니다.</li>
+</ul>
+
+<h2>4. 제3자 제공 및 문의</h2>
+<p>수집된 정보는 제3자에게 판매·제공하지 않습니다. 개인정보 관련 문의는 <a href="mailto:laklak5000@gmail.com">laklak5000@gmail.com</a>으로 연락해 주세요.</p>
+
+<h2 id="use">5. 서비스 이용 안내 (약관)</h2>
+<ul>
+<li>락락 북리뷰 에디터는 무료 온라인 편집 도구로, 있는 그대로(AS-IS) 제공됩니다.</li>
+<li>브라우저 저장소 초기화나 기기 변경에 대비해 중요한 작업은 「구글 드라이브」 자동 동기화 또는 「작업 파일 내려받기」로 보관해 주세요.</li>
+<li>사용자가 직접 업로드한 이미지·글꼴·텍스트에 대한 저작권 및 책임은 사용자 본인에게 있습니다.</li>
+</ul>
+</main>
+</body>
+</html>
