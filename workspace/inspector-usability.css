@@ -97,4 +97,26 @@ html[data-ui-theme] #annotationTools .ink-palette button.inspector-color-recent-
  html[data-ui-theme] .workspace-shell #inspector.settings-has-navigation .settings-task-panel :is(.inspector-detail,.geometry-details){margin:8px 0 10px;border-color:var(--sx-border-subtle,#e1e8f2);border-radius:10px}
  html[data-ui-theme] .workspace-shell #inspector.settings-has-navigation .settings-task-panel :is(.inspector-detail,.geometry-details)>summary{min-height:36px;padding:8px 10px;font-size:11.5px;font-weight:650}
  html[data-ui-theme] .workspace-shell #inspector.settings-has-navigation .inspector-field-hint{font-size:10.5px;line-height:1.55}
+ html[data-ui-theme] .workspace-shell #inspector{container-type:inline-size;container-name:inspector}
+ @container inspector (min-width:410px){
+  html[data-ui-theme] .workspace-shell #inspector :is(.geometry-details,.inspector-detail) > .settings-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 10px;align-items:start}
+  html[data-ui-theme] .workspace-shell #inspector :is(.geometry-details,.inspector-detail) > .settings-fields > :is(details,p,small,.alignment-tools,.aspect-lock-toggle,.text-actions,.text-marks,.highlight-options,.quote-placement-fields,.tail-tools,.notebook-inspector-options,.design-binding){grid-column:1 / -1}
+  html[data-ui-theme] .workspace-shell #inspector :is(.geometry-details,.inspector-detail) > .settings-fields > label.property:has(textarea){grid-column:1 / -1}
+  html[data-ui-theme] .workspace-shell #inspector :is(.geometry-details,.inspector-detail) > .settings-fields > label.property[data-settings-label="요소 이름"],
+  html[data-ui-theme] .workspace-shell #inspector :is(.geometry-details,.inspector-detail) > .settings-fields > label.property[data-settings-label="출처"]{grid-column:1 / -1}
+  html[data-ui-theme] .workspace-shell #inspector .text-primary{grid-template-columns:repeat(2,minmax(0,1fr))}
+  html[data-ui-theme] .workspace-shell #inspector .alignment-tools > div{grid-template-columns:repeat(3,minmax(0,1fr))}
+  html[data-ui-theme] .workspace-shell #inspector .settings-task-panel[data-settings-task="layout"],
+  html[data-ui-theme] .workspace-shell #inspector .settings-task-panel[data-settings-task="surface"],
+  html[data-ui-theme] .workspace-shell #inspector .settings-task-panel[data-settings-task="effects"]{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 10px;align-items:start}
+  html[data-ui-theme] .workspace-shell #inspector .settings-task-panel > :not(label.property):not(button){grid-column:1 / -1}
+  html[data-ui-theme] .workspace-shell #inspector .settings-task-panel > label.property:has(textarea){grid-column:1 / -1}
+ }
+ @container inspector (min-width:530px){
+  html[data-ui-theme] .workspace-shell #inspector :is(.geometry-details,.inspector-detail) > .settings-fields{grid-template-columns:repeat(3,minmax(0,1fr))}
+  html[data-ui-theme] .workspace-shell #inspector .settings-task-panel[data-settings-task="layout"],
+  html[data-ui-theme] .workspace-shell #inspector .settings-task-panel[data-settings-task="surface"],
+  html[data-ui-theme] .workspace-shell #inspector .settings-task-panel[data-settings-task="effects"]{grid-template-columns:repeat(3,minmax(0,1fr))}
+  html[data-ui-theme] .workspace-shell #inspector .alignment-tools > div{grid-template-columns:repeat(6,minmax(0,1fr))}
+ }
 }
