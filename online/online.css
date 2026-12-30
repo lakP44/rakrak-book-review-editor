@@ -27,6 +27,8 @@ html[data-ui-theme] body>header .laklak-account-btn:is([data-state=permission],[
 .laklak-drive-list{display:grid;gap:6px;max-height:200px;overflow:auto}
 .laklak-drive-item{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 10px;border:1px solid var(--ui-border,#dce1e4);border-radius:8px;background:var(--ui-surface,#fff);color:var(--ui-text,#25343c)}
 .laklak-drive-item small{color:var(--ui-muted,#6d7a82);display:block}
+.laklak-drive-notice{display:grid;gap:7px;padding:10px 12px;border:1px solid color-mix(in srgb,var(--ui-warning,#c48420) 55%,var(--ui-border,#dce1e4));border-radius:9px;background:color-mix(in srgb,var(--ui-warning,#c48420) 11%,var(--ui-surface,#fff));color:var(--ui-text,#1f2e36)}
+.laklak-drive-notice strong{font-size:12.5px}
 .laklak-drive-config{border:1px solid var(--ui-border,#e1e6e9);border-radius:9px;padding:9px 12px;background:var(--ui-soft,#f8fafb);color:var(--ui-text,#25343c)}
 .laklak-drive-config summary{cursor:pointer;font-size:12px;font-weight:600;color:var(--ui-muted,#4a5860)}
 .laklak-drive-config-body{display:grid;gap:8px;margin-top:9px}
